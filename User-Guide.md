@@ -70,7 +70,11 @@ The application recognizes the following user actions:
 * Advanced settings depend on EUC specific module.
 ## Settings
 Generally tap these buttons to change them:
-* Enable/Disable Bluetooth
+* Bluetooth (Shows as Airplane if bluetooth radio is currently off)
+** Enable/Disable Console (??)
+** Enable/Disable Gadget Bridge connection
+** Enable/Disable ... Watch (??)
+** Musical Note (Nothing happens when tapped?)
 * Paint Brush (??)
 * Alarm Toggle
 * Vibrate  (??)
