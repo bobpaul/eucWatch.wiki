@@ -1,6 +1,6 @@
 
 
-# User Actions
+# User Actions Overview
 
 The application recognizes the following user actions:
 * Swipe left
