@@ -7,23 +7,17 @@ The application recognizes the following user actions:
 -- Generally for navigation
 * Swipe right
 -- Generally for navigation
-
 * Swipe up
 -- Generally to go to settings
-
 * Swipe down
 -- Blank the screen or change from day to night mode in EUC displays
-
 * Button Press
 -- Generally back
-
 * Long Button Press
 -- Connect / Disconnect from last used wheel
-
 * Tap
 * Double Tap
 * Long Tap
-
 
 # Screens
 ## Main Screen
