@@ -38,43 +38,43 @@ The application recognizes the following user actions:
 * Button press to EUC Dashboard or Screen Off
 ## EUC Dashboard
 * Quick Look
-** Some Number, Another number, Battery Percentage
-** Current Speed (Large number)
+  * Some Number, Another number, Battery Percentage
+  * Current Speed (Large number)
 * Detailed Stats
-** Some number, EUC Battery Percentage
-** Avg Speed, RunTime (trip time)
-** Trip Distance, Total (Odometer)
+  * Some number, EUC Battery Percentage
+  * Avg Speed, RunTime (trip time)
+  * Trip Distance, Total (Odometer)
 ### Navigation
-* Quick Look
-** Up to Settings
-** Down Detailed Stats
-** Left to Main Screen
-** Right to EUC Dashboard Settings (Or if disconnected from wheel, to Garage)
-** Button toggle screen On/Off (or special function if set: example Horn)
-* Detailed Stats
-** Up to Settings
-** Down to Quick Look
-** Left to Main Screen
-** Right to EUC Dashboard Settings (Or if disconnected from wheel, to Garage)
-** Button toggle screen On/Off (or special function if set: example Horn)
+* Simple
+  * Up to Settings
+  * Down Detailed Stats
+  * Left to Main Screen
+  * Right to EUC Dashboard Settings (Or if disconnected from wheel, to Garage)
+  * Button toggle screen On/Off (or special function if set: example Horn)
+* Digital
+  * Up to Settings
+  * Down to Quick Look
+  * Left to Main Screen
+  * Right to EUC Dashboard Settings (Or if disconnected from wheel, to Garage)
+  * Button toggle screen On/Off (or special function if set: example Horn)
 ### EUC Dashboard Settings
 * Left/Right to toggle between "Options" and "Advanced"
 * Options provides:
-** Light On/Off/Strobe
-** Horn Enable/Disable (When enabled, watch button beeps wheel)
-** EUC World Connect
-*** Long press results in "Not Available"; unsure how to use.
-** Haptic Alert configuration (receive vibration alerts due to speed, current, temp, or battery levels)
-*** Tap in upper right corner of text box to increase number, in upper left corner to decrease number
-*** It's unclear what changing the "Resolution" setting does.
+  * Light On/Off/Strobe
+  * Horn Enable/Disable (When enabled, watch button beeps wheel)
+  * EUC World Connect
+    * Long press results in "Not Available"; unsure how to use.
+  * Haptic Alert configuration (receive vibration alerts due to speed, current, temp, or battery levels)
+    * Tap in upper right corner of text box to increase number, in upper left corner to decrease number
+    * It's unclear what changing the "Resolution" setting does.
 * Advanced settings depend on EUC specific module.
 ## Settings
 Generally tap these buttons to change them:
 * Bluetooth (Shows as Airplane if bluetooth radio is currently off)
-** Enable/Disable Console (??)
-** Enable/Disable Gadget Bridge connection
-** Enable/Disable ... Watch (??)
-** Musical Note (Nothing happens when tapped?)
+  * Enable/Disable Console (??)
+  * Enable/Disable Gadget Bridge connection
+  * Enable/Disable ... Watch (??)
+  * Musical Note (Nothing happens when tapped?)
 * Paint Brush (??)
 * Alarm Toggle
 * Vibrate  (??)
@@ -83,15 +83,15 @@ Generally tap these buttons to change them:
 * Flashlight (??)
 * Info - Provides watch/firmware specific info and Restart/Shutdown options
 * Alarms
-** Provides 3 time based alarms
-** Tap to enable/Disable an alarm
-** Long Tap to set? Unclear how to set.
+  * Provides 3 time based alarms
+  * Tap to enable/Disable an alarm
+  * Long Tap to set? Unclear how to set.
 ### Navigation
 * Up - to main screen
 * Down - to main screen
 * Left - to main screen
 * Right - Toggle between Settings and Apps
-** Apps can be customized via the Web loader used for installation, but include Calculator, Insect Repellent (??), an Hour Glass (??), and the Hello World example
+  * Apps can be customized via the Web loader used for installation, but include Calculator, Insect Repellent (??), an Conway's Game of Life, and the Hello World example
 * Button Press - to main screen
 ## Gadget Bridge Functions
 I think everything on this screen requires connection to the Gadget Bridge app on android. See [Issue #6](https://github.com/enaon/eucWatch/issues/6) for instructions on connecting to Gadget Bridge. Those instructions should move to this wiki.
