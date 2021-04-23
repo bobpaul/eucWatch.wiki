@@ -20,7 +20,7 @@ The application recognizes the following user actions:
 * Long Tap
 
 # Screens
-## Main Screen
+## [Main Screen](https://github.com/enaon/eucWatch/tree/main/P8/main)
 * Day of Month, Day of Week, Battery percentage
 * Time
 * the words "EUC Watch"
@@ -30,13 +30,13 @@ The application recognizes the following user actions:
 * Left to Gadget Bridge features (notifications, etc)
 * Right to EUC Dashboard
 * Button press to EUC Dashboard or Screen Off
-## EUC Dashboard
+## [EUC Dashboard](https://github.com/enaon/eucWatch/tree/main/P8/dash)
 * Quick Look
-  * Some Number, Another number, Battery Percentage
+  * Temp (??), Current (??), Battery Percentage
   * Current Speed (Large number)
 * Detailed Stats
-  * Some number, EUC Battery Percentage
-  * Avg Speed, RunTime (trip time)
+  * Temp (??), EUC Battery Percentage
+  * Avg Speed, RunTime (Current??)
   * Trip Distance, Total (Odometer)
 ### Navigation
 * Simple
@@ -62,7 +62,7 @@ The application recognizes the following user actions:
     * Tap in upper right corner of text box to increase number, in upper left corner to decrease number
     * It's unclear what changing the "Resolution" setting does.
 * Advanced settings depend on EUC specific module.
-## Settings
+## [Settings](https://github.com/enaon/eucWatch/tree/main/P8/settings)
 Generally tap these buttons to change them:
 * Bluetooth (Shows as Airplane if bluetooth radio is currently off)
   * Enable/Disable Console (??)
